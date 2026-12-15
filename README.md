@@ -1,5 +1,3 @@
-# RellzyStore1
-GAME STORE DIGITAL 
 <!DOCTYPE html>
 <html lang="id">
 <head>
